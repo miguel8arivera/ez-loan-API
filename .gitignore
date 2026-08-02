@@ -1,0 +1,55 @@
+# =========================
+# Build results
+# =========================
+bin/
+obj/
+out/
+
+# =========================
+# Visual Studio / Rider files
+# =========================
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# =========================
+# .NET publish / packages
+# =========================
+publish/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =========================
+# Test results
+# =========================
+TestResults/
+[Cc]overage/
+*.trx
+
+# =========================
+# Local database (SQLite)
+# =========================
+*.db
+*.db-shm
+*.db-wal
+
+# =========================
+# Local secrets / machine-specific config
+# (do NOT commit real secrets; use `dotnet user-secrets` instead)
+# =========================
+appsettings.*.local.json
+secrets.json
+*.pfx
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
